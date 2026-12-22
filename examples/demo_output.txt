@@ -1,0 +1,18 @@
+synthetic scene (seed 42): 10400 points
+input points        : 10400
+after voxel (0.150 m) : 8542
+SOR removed         : 265  (k=12, std_mul=1.00, threshold=0.701 m)
+ground points       : 5499
+non-ground points   : 2778
+ground plane        : -0.020x + 0.010y + 1.000z + -0.000 = 0
+ground precision    : 0.9905
+ground recall       : 1.0000
+clusters found      : 7  (2701 of 2778 non-ground points clustered)
+  cluster 0: 676 pts, centroid (-5.971, 2.983, 1.030), size 4.571 x 1.883 x 1.480 m
+  cluster 1: 427 pts, centroid (8.034, 4.478, 1.530), size 3.060 x 0.893 x 2.212 m
+  cluster 2: 349 pts, centroid (3.982, -3.967, 1.121), size 1.553 x 1.567 x 1.702 m
+  cluster 3: 322 pts, centroid (11.028, -5.979, 1.714), size 2.902 x 3.076 x 2.470 m
+  cluster 4: 313 pts, centroid (-10.005, -4.972, 0.942), size 3.083 x 3.064 x 2.212 m
+  cluster 5: 310 pts, centroid (6.007, 0.493, 1.120), size 2.618 x 2.629 x 1.976 m
+  cluster 6: 304 pts, centroid (-1.988, 6.510, 1.216), size 2.511 x 2.837 x 2.231 m
+pipeline time       : 2931.2 ms

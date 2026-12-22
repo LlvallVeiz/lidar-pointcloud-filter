@@ -1,0 +1,17 @@
+# Build artifacts
+*.o
+lidar_filter
+tests/run_tests
+build/
+cmake-build-*/
+
+# Generated data (regenerate with `make preview`)
+assets/classified.csv
+*.xyz
+!examples/sample.xyz
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+__pycache__/
